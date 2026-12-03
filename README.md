@@ -92,7 +92,7 @@ To run this project on your local machine:
 
 ## 🌐 Live Portfolio
 
-[Visit My Portfolio](YOUR_VERCEL_DEPLOYMENT_URL)
+[Visit My Portfolio](https://portfolio-website-ten-pied-58.vercel.app/)
 
 ## 📬 Connect With Me
 
