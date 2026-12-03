@@ -1,12 +1,12 @@
-import About from "./Components/About";
+import About from "./components/About";
 import Contact from "./components/Contact";
 
-import Home from "./Components/Home";
+import Home from "./components/Home";
 
-import JourneyEducation from "./Components/JourneyEducation";
+import JourneyEducation from "./components/JourneyEducation";
 import Projects from "./components/Projects";
 
-import TechStack from "./Components/TechStack";
+import TechStack from "./components/TechStack";
 import ToolsMaster from "./components/ToolsMaster";
 
 function App() {
