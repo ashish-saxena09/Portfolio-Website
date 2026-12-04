@@ -98,7 +98,7 @@ To run this project on your local machine:
 
 - **GitHub:** https://github.com/Ashish-Saxena09
 - **Email:** saxenaashish5409@gmail.com
-- **LinkedIn:** https://www.linkedin.com/in/ashish-saxena-852006454/
+- **LinkedIn:** https://www.linkedin.com/in/ashish-saxena-65b385454
 
 ---
 

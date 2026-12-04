@@ -3,16 +3,6 @@ import "./Home.css";
 function Home() {
   return (
     <section className="home" id="home">
-      <nav className="navbar">
-        <h2 className="logo">AS.</h2>
-
-        <div className="nav-links">
-          <a href="#about">About</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
-        </div>
-      </nav>
-
       <div className="home-content">
         <div className="intro-line">
           <p>Hi! I am</p>

@@ -1,3 +1,4 @@
+import { FaGithub } from "react-icons/fa";
 import "./Projects.css";
 
 function Projects() {
@@ -59,14 +60,26 @@ function Projects() {
             </div>
           </div>
 
-          <a
-            href="https://ola-clone-project-iota.vercel.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="project-link"
-          >
-            VIEW LIVE PROJECT ↗
-          </a>
+          <div className="project-actions">
+            <a
+              href="https://ola-clone-project-iota.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="project-link project-link-primary"
+            >
+              VIEW LIVE PROJECT ↗
+            </a>
+
+            <a
+              href="https://github.com/Vasu0724/OLA_clone_project"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="project-link project-link-secondary"
+            >
+              <FaGithub />
+              <span>SOURCE CODE ↗</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>

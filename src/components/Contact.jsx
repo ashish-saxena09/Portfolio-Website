@@ -40,7 +40,7 @@ function Contact() {
             <span className="contact-arrow">↗</span>
           </a>
 
-          <a href="tel:+919354360664" target="_blank">
+          <a href="tel:+919354360664">
             <FaPhone />
             <span>Call Me</span>
             <span className="contact-arrow">↗</span>
@@ -57,7 +57,7 @@ function Contact() {
           </a>
 
           <a
-            href="https://www.linkedin.com/in/ashish-saxena-852006454/"
+            href="https://www.linkedin.com/in/ashish-saxena-65b385454"
             target="_blank"
             rel="noopener noreferrer"
           >
